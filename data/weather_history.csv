@@ -1,0 +1,6 @@
+Date,City,Temperature,Humidity,Condition,Description,Wind Speed
+2026-05-07 18:40:24,Mumbai,32.99,43,Smoke,smoke,5.66
+2026-05-07 18:43:29,Mumbai,32.99,43,Smoke,smoke,5.66
+2026-05-07 19:12:23,Delhi,29.05,42,Clear,clear sky,4.12
+2026-05-07 19:13:04,Pune,31.89,24,Clouds,scattered clouds,5.35
+2026-05-07 19:13:43,Bengaluru,30.03,49,Clouds,few clouds,7.15
